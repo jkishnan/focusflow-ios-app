@@ -1,14 +1,12 @@
-//
-//  FocusFlowApp.swift
-//  FocusFlow
-//
-//  Created by Jaya Kishnani on 3/1/26.
-//
-
 import SwiftUI
 
 @main
 struct FocusFlowApp: App {
+    
+    init() {
+        NotificationManager.shared.requestPermission()
+    }
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
